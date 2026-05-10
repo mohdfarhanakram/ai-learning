@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# uv
+.uv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Models / weights / large data
+*.gguf
+*.safetensors
+*.bin
+*.pth
+*.pkl
+models/
+checkpoints/
+data/raw/
+data/processed/
+
+# Vector stores (local)
+*.qdrant/
+chroma_db/
+.chromadb/
+
+# Secrets — NEVER commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.json
+
+# Logs / runs
+*.log
+runs/
+mlruns/
+wandb/
+.langfuse/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.cursor/
+
+# Personal — local-only (NEVER commit)
+_private/
+NOTES_PRIVATE.md
+*.local.md
+*.private.md
+journal/
+.scratchpad/

@@ -1,0 +1,47 @@
+[project]
+name = "ai-learning"
+version = "0.1.0"
+description = "GenAI Solution Architect learning journey — 12-week intensive"
+requires-python = ">=3.11"
+authors = [
+    { name = "Mohd Farhan", email = "mohdfarhanakram@gmail.com" }
+]
+readme = "README.md"
+
+# Dependencies grow as we move through weeks.
+# Week 0 keeps it minimal: notebook + numpy + a quick LLM client.
+dependencies = [
+    "ipykernel>=6.29",
+    "jupyterlab>=4.2",
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+    "python-dotenv>=1.0",
+    "rich>=13.7",
+]
+
+[project.optional-dependencies]
+# Activated in Week 1 (`uv sync --extra week1`)
+week1 = [
+    "sentence-transformers>=3.0",
+    "scikit-learn>=1.5",
+    "umap-learn>=0.5",
+]
+# Activated in Week 2
+week2 = [
+    "ollama>=0.3",
+    "openai>=1.40",
+    "anthropic>=0.30",
+]
+# Activated in Week 3
+week3 = [
+    "instructor>=1.4",
+    "pydantic>=2.8",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B"]
